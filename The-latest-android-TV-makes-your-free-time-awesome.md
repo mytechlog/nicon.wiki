@@ -30,5 +30,5 @@ Where can you buy your products?
 When you wish to buy any one of the accessories that are above then you have to choose one of the online service providers.
  •	It is because here all the models would be listed along with the price tag so that it would be easy for you to compare and pick.
  •	For each product that you buy, you can able to get an attractive discount offers as well as you can able to get free delivery.
-This is the best chance for you to  set-top box here from the online store and you can able to buy your high-quality products and enjoy your time with your family.
+This is the best chance for you to [get the true 4k android tv set-top box here](http://www.mibox.ca/) from the online store and you can able to buy your high quality products and enjoy your time with your family.
 
