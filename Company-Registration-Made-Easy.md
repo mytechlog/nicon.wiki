@@ -7,18 +7,18 @@ Fortunately, no company owner has to walk this path alone and providers of quick
 
 Even more confused? Not to worry, as corporate business service providers can assist with legal, as well as the day-to-day aspects of your business. Services can include an unmatched level of quality products and service such as:
 
-*** ASIC Certificate of Registration of a Company. 
-*** A Company Name from a pre-reserved name list. 
-*** Copies of your company's constitution. 
-*** Bank Account Kits. 
-*** Loan Agreements. 
-*** Summary of the Directors Duties. 
-*** Register of Directors, Secretaries and Members. 
-*** Declarations of Consent. 
-*** Applications of Shares and Share Certificates. 
-*** Application and Allotment Journal. 
-*** Transfer Journal & precedent Share Transfer documentation. 
-*** Secretarial Minutes.
+- ASIC Certificate of Registration of a Company.    
+- A Company Name from a pre-reserved name list.     
+- Copies of your company's constitution.                                                                                   
+- Bank Account Kits.                                                                                                  
+- Loan Agreements.                                                                                                        
+- Summary of the Directors Duties.                                                                                                                                                                                                                                      
+- Register of Directors, Secretaries and Members. 
+- Declarations of Consent. 
+- Applications of Shares and Share Certificates. 
+- Application and Allotment Journal.                                      
+- Transfer Journal & precedent Share Transfer documentation.                                                
+- Secretarial Minutes.                                                            
 
 These few examples already show how versatile the services of a premium corporate management services provider can be. Leading experts understand the difficulties new business owners face and, therefore, provide step-by-step guides and documents with easy to follow instructions and clearly marked signature pages. All their products are supplied in 2 or 3 ring registers, or if registers are not required, holes in the documents can be punched to suit any type of filing system. Spare copies of all documents will also be supplied, as well as a Seal Register.
 
