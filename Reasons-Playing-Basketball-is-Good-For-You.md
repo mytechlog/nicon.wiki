@@ -2,7 +2,7 @@ Do you know that basketball is one of the most famous sports worldwide? It’s t
 If you are one of them and if you want to start practicing this sport yourself, stay here as we unravel the top reasons basketball is good for you. Enjoy!
 
 
-## ### It’s Affordable
+### It’s Affordable
 Many people get easily put off by sports that are too expensive and require special gear and outfits. With basketball, the situation is far from that.
 This is a sport that asks for only a ball and a court. And you can find those easily. You can get a cheaper ball that’ll serve its purpose and a court in your neighborhood or even at a school as most of them have some.
 Aside from this, you don’t need expensive clothing and shoes, either. People play basketball in whatever they find at home. But if you want to be more professional and protect your feet, you can at least get some sneakers that are more accurate for playing sports.
